@@ -1,0 +1,14 @@
+{
+	"name": "three-tile-demo",
+	"version": "0.11.10",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"crypto-js": "^4.2.0",
+		"three-tile": "../lib",
+		"three-tile-plugin": "../plugin"
+	}
+}
